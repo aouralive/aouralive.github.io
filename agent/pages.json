@@ -1,5 +1,5 @@
 {
- "n": 41,
+ "n": 42,
  "pages": [
   {
    "file": "hi-work-from-home-phone-india.html",
@@ -287,6 +287,13 @@
    "lang": "en",
    "country": "Nigeria",
    "date": "2026-12-04"
+  },
+  {
+   "file": "fr-flex-online-job-moms-students-france.html",
+   "title": "Travailler à son rythme depuis chez soi en France",
+   "lang": "fr",
+   "country": "France",
+   "date": "2026-12-05"
   }
  ]
 }
