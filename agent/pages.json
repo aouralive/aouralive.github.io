@@ -1,5 +1,5 @@
 {
- "n": 47,
+ "n": 48,
  "pages": [
   {
    "file": "hi-work-from-home-phone-india.html",
@@ -329,6 +329,13 @@
    "lang": "en",
    "country": "Pakistan",
    "date": "2026-12-11"
+  },
+  {
+   "file": "es-trabajo-flexible-celular-argentina.html",
+   "title": "Oportunidad de trabajo flexible desde el celular en Argentina",
+   "lang": "es",
+   "country": "Argentina",
+   "date": "2026-12-12"
   }
  ]
 }
