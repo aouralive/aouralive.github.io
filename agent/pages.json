@@ -1,5 +1,5 @@
 {
- "n": 65,
+ "n": 66,
  "pages": [
   {
    "file": "hi-work-from-home-phone-india.html",
@@ -455,6 +455,13 @@
    "lang": "hi",
    "country": "India",
    "date": "2026-12-31"
+  },
+  {
+   "file": "en-safety-and-privacy-tips-for-filipina-live-streamers.html",
+   "title": "Safety and Privacy Tips for Women Who Go Live Online in the Philippines",
+   "lang": "en",
+   "country": "Philippines",
+   "date": "2027-01-01"
   }
  ]
 }
